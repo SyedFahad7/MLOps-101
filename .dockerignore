@@ -1,0 +1,29 @@
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# IDE
+.vscode/
+.idea/
+
+# Documentation
+*.md
+GUIDE.md
+
+# DVC
+.dvc/
+
+# Data (if you want to exclude from image)
+# data/
+
+

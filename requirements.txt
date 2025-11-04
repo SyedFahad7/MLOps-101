@@ -1,0 +1,18 @@
+scikit-learn==1.3.2  # for LinearRegression model and metrics
+
+fastapi==0.104.1  # for building REST APIs
+uvicorn[standard]==0.24.0
+
+# Experiment Tracking
+mlflow==2.8.1  # for our project experiment tracking and model versioning
+
+dvc==3.38.1  # DVC (Data Version Control) for data and model versioning
+
+
+pandas==2.1.3  
+numpy==1.26.2  
+
+# additional 
+pydantic==2.5.0  # Data validation (used by FastAPI)
+python-multipart==0.0.6  
+
